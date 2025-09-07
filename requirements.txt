@@ -1,0 +1,14 @@
+# Web UI Framework
+chainlit==2.7.2
+
+# Agent Framework
+langchain==0.3.27
+langgraph==0.6.6
+
+# LLM Integrations
+langchain_ollama==0.3.7
+langchain-google-genai==2.1.10
+
+# Model Context Protocol
+mcp[cli]==1.13.1
+langchain_mcp_adapters==0.1.9 
